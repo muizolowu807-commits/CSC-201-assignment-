@@ -1,21 +1,16 @@
 #include <iostream>
 using namespace std;
 
-int main()
-{
-    int number;
+int main() {
+    double celsius, fahrenheit;
 
-    cout << "Enter a number: ";
-    cin >> number;
+    cout << "Enter temperature in Celsius: ";
+    cin >> celsius;
 
-    if (number % 2 == 0)
-    {
-        cout << number << " is Even";
-    }
-    else
-    {
-        cout << number << " is Odd";
-    }
+    fahrenheit = (celsius * 9.0 / 5.0) + 32;
+
+    cout << "Temperature in Fahrenheit: "
+         << fahrenheit << endl;
 
     return 0;
 }
